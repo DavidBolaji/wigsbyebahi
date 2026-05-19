@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --primary: 345 71% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 340 20% 96%;
+  --muted: 340 10% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 345 71% 55%;
+  --radius: 0.75rem;
+
+  color-scheme: light;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Account for sticky header (announcement bar ~32px + header ~60px + filter bar ~52px) */
+  scroll-padding-top: 148px;
+}
+
+body {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(224, 85, 117, 0.25);
+  color: #111827;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+.container {
+  width: min(1280px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+/* Product card image hover */
+.product-image-wrap img {
+  transition: transform 0.5s ease;
+}
+.product-image-wrap:hover img {
+  transform: scale(1.06);
+}
